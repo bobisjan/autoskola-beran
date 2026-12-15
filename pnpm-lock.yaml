@@ -272,8 +272,8 @@ importers:
         specifier: 3.10.2
         version: 3.10.2
       prettier-plugin-ember-template-tag:
-        specifier: 2.1.8
-        version: 2.1.8(prettier@3.10.2)(supports-color@8.1.1)
+        specifier: 2.1.9
+        version: 2.1.9(prettier@3.10.2)
       qunit:
         specifier: 3.0.0
         version: 3.0.0
@@ -2493,6 +2493,9 @@ packages:
   content-tag@4.2.1:
     resolution: {integrity: sha512-DZwqYmBVGfCrybcMpXv5y5wkbicXZ5zlktIy4hH4EE3q/Sk3W2SRENJa3re+Ak8aegoKgOPCGZSuFmbQQ+h+GQ==}
 
+  content-tag@4.3.0:
+    resolution: {integrity: sha512-SJEtsq8d2OyV/uzv0L48yEbsAL62HOfHg+t2pq3c86Xess39ujW+Uf/zO0Lec4Ny0wwbcxCLPcs99ZYA/Fv1QQ==}
+
   content-type@2.1.0:
     resolution: {integrity: sha512-mj7UPXE0jaqaOsukNZRUEfEi2AcL7C/vwmwcHV0O97eO1E1pxBZuyjlZrx5seTaNBg1U6+o35wpa35Qfcc+7ag==}
     engines: {node: '>=18'}
@@ -4639,8 +4642,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier-plugin-ember-template-tag@2.1.8:
-    resolution: {integrity: sha512-ioLdBFoZ11kuiuFF9/bGwHgzjiU3vQVOF1rQhcuEqGc1jmKBH+G3i3BL2yHGum2Z2IQOE/7MPstYo5iAU0Uhlw==}
+  prettier-plugin-ember-template-tag@2.1.9:
+    resolution: {integrity: sha512-dCovhHDz0DBhoKJMWy1bWBx5W0OGFyEiylNCIx9NKVSpjHsLKx4nACRfvY9TSQrJMNZWZB/PR162AI7emuJs3Q==}
     engines: {node: 18.* || >= 20}
     peerDependencies:
       prettier: '>= 3.0.0'
@@ -8741,6 +8744,8 @@ snapshots:
 
   content-tag@4.2.1: {}
 
+  content-tag@4.3.0: {}
+
   content-type@2.1.0: {}
 
   convert-source-map@2.0.0: {}
@@ -11201,13 +11206,11 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-ember-template-tag@2.1.8(prettier@3.10.2)(supports-color@8.1.1):
+  prettier-plugin-ember-template-tag@2.1.9(prettier@3.10.2):
     dependencies:
-      '@babel/traverse': 7.29.12(supports-color@8.1.1)
-      content-tag: 4.2.1
+      '@babel/traverse': 8.1.7
+      content-tag: 4.3.0
       prettier: 3.10.2
-    transitivePeerDependencies:
-      - supports-color
 
   prettier@2.8.8: {}
 
